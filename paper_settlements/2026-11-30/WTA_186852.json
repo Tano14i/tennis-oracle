@@ -1,0 +1,17 @@
+{
+  "settlement_schema": 1,
+  "source": "ESPN_SCOREBOARD_POST_WITH_WINNER_FLAG",
+  "source_match_id": "186852",
+  "tour": "WTA",
+  "fixture_date": "2026-11-30",
+  "matched_as_of_utc": "2026-12-01T07:43:30.413389+00:00",
+  "original_snapshot_utc": "2026-11-30T16:51:08.226876+00:00",
+  "model_id": "elo_g28_s36_w065_prior12_v1",
+  "no_real_wager": true,
+  "actual_winner": "Sonay Kartal",
+  "predicted_correct": true,
+  "picked_winner_probability": 0.665119,
+  "brier": 0.11214528416099999,
+  "quoted_paper_unit_net": null,
+  "quoted_decimal_odds": null
+}
