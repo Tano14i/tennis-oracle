@@ -1,0 +1,17 @@
+{
+  "settlement_schema": 1,
+  "source": "ESPN_SCOREBOARD_POST_WITH_WINNER_FLAG",
+  "source_match_id": "186866",
+  "tour": "WTA",
+  "fixture_date": "2026-12-02",
+  "matched_as_of_utc": "2026-12-03T13:19:55.885140+00:00",
+  "original_snapshot_utc": "2026-12-02T08:56:50.192898+00:00",
+  "model_id": "elo_g28_s36_w065_prior12_v1",
+  "no_real_wager": true,
+  "actual_winner": "Veronika Podrez",
+  "predicted_correct": true,
+  "picked_winner_probability": 0.56162,
+  "brier": 0.19217702439999998,
+  "quoted_paper_unit_net": null,
+  "quoted_decimal_odds": null
+}
