@@ -1,0 +1,17 @@
+{
+  "settlement_schema": 1,
+  "source": "ESPN_SCOREBOARD_POST_WITH_WINNER_FLAG",
+  "source_match_id": "186878",
+  "tour": "WTA",
+  "fixture_date": "2026-12-04",
+  "matched_as_of_utc": "2026-12-04T19:42:22.075309+00:00",
+  "original_snapshot_utc": "2026-12-04T09:10:07.054221+00:00",
+  "model_id": "elo_g28_s36_w065_prior12_v1",
+  "no_real_wager": true,
+  "actual_winner": "Aliona Falei",
+  "predicted_correct": true,
+  "picked_winner_probability": 0.53352,
+  "brier": 0.21760359040000002,
+  "quoted_paper_unit_net": null,
+  "quoted_decimal_odds": null
+}
