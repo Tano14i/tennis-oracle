@@ -1,0 +1,17 @@
+{
+  "settlement_schema": 1,
+  "source": "ESPN_SCOREBOARD_POST_WITH_WINNER_FLAG",
+  "source_match_id": "187594",
+  "tour": "WTA",
+  "fixture_date": "2026-12-16",
+  "matched_as_of_utc": "2026-12-16T15:56:48.528826+00:00",
+  "original_snapshot_utc": "2026-12-16T01:06:12.814902+00:00",
+  "model_id": "elo_g28_s36_w065_prior12_v1",
+  "no_real_wager": true,
+  "actual_winner": "Sara Sorribes Tormo",
+  "predicted_correct": true,
+  "picked_winner_probability": 0.553077,
+  "brier": 0.19974016792899996,
+  "quoted_paper_unit_net": null,
+  "quoted_decimal_odds": null
+}
