@@ -1,0 +1,40 @@
+{
+  "mode": "PROSPECTIVE_PAPER_ONLY",
+  "ledger_schema": 1,
+  "first_capture_run": "49689579099-1",
+  "source_model_version": "elo_g28_s36_w065_prior12_v1",
+  "model_git_revision": "41faffbec5b5a9a703adbb051feb75a544c57e42",
+  "prediction": {
+    "fixture_id": "187609",
+    "tour": "WTA",
+    "surface": "Hard",
+    "surface_source": "ESPN_tournament_heuristic",
+    "tournament": "Open BLS de Limoges",
+    "p1": "Maria Timofeeva",
+    "p2": "Greet Minnen",
+    "p1_historical_id": 221237,
+    "p2_historical_id": 213889,
+    "scheduled_start_utc": "2026-12-16T18:00:00+00:00",
+    "captured_at_utc": "2026-12-16T01:06:12.814902+00:00",
+    "history_last_date": "2026-12-12",
+    "model_id": "elo_g28_s36_w065_prior12_v1",
+    "p1_probability": 0.585674,
+    "picked_winner_name": "Maria Timofeeva",
+    "picked_winner_probability": 0.585674,
+    "p1_prior_matches": 17,
+    "p2_prior_matches": 20,
+    "quality_flags": {
+      "surface_not_independently_verified": true,
+      "cold_start": false,
+      "market_quote_unavailable": true
+    },
+    "odds_decimal": null,
+    "market_status": "missing_eligible_h2h_quote",
+    "bookmaker": null,
+    "provider_last_update_utc": null,
+    "paper_only": true,
+    "wager_submitted": false
+  },
+  "settlement_status": "pending",
+  "no_real_wager": true
+}
