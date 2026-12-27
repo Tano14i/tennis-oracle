@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "mode": "PROSPECTIVE_RESEARCH_PAPER_ONLY",
+  "captured_at_utc": "2026-12-27T11:45:10.879866+00:00",
+  "model_id": "elo_g28_s36_w065_prior12_v1",
+  "status": "BLOCKED_NO_PREDICTIONS",
+  "reason": "HTTPError: HTTP Error 503: Backend.max_conn reached",
+  "predictions": [],
+  "predictions_count": 0,
+  "priced_predictions": 0,
+  "no_wager_execution": true
+}
